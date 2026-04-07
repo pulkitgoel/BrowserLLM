@@ -1,0 +1,25 @@
+{
+  "name": "gemma-browser-llm",
+  "version": "1.0.0",
+  "description": "Gemma 3 2B running in browser with Transformers.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src",
+    "format": "prettier --write \"src/**/*.{js,jsx,json,css}\""
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.0.0-next.11",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zustand": "^4.4.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react-swc": "^3.3.0",
+    "vite": "^4.4.0"
+  }
+}
